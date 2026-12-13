@@ -1,0 +1,467 @@
+/* ===============================
+   HOME PAGE - MODERN GRADIENT UI
+================================== */
+
+.landing{
+    width:100%;
+    min-height:100vh;
+    background:linear-gradient(180deg,#f5f7ff 0%,#eef2ff 40%,#f8fafc 100%);
+    color:#1e293b;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+
+    max-width:1300px;
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+
+    padding:80px 40px;
+}
+
+.hero-left{
+    flex:1;
+}
+
+.hero-left h1{
+
+    font-size:52px;
+    font-weight:700;
+    line-height:1.25;
+    margin-bottom:20px;
+    letter-spacing:-1px;
+    color:#1e1b4b;
+
+}
+
+.hero-left span{
+    background:linear-gradient(90deg,#4f46e5,#7c3aed,#2563eb);
+    background-size:200% auto;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+    animation:gradientShift 6s ease infinite;
+}
+
+@keyframes gradientShift{
+    0%{background-position:0% center;}
+    50%{background-position:100% center;}
+    100%{background-position:0% center;}
+}
+
+.hero-left p{
+
+    font-size:18px;
+    color:#64748b;
+    line-height:1.8;
+    max-width:650px;
+    margin-bottom:35px;
+
+}
+
+/* ================= BUTTONS ================= */
+
+.primary-btn,
+.secondary-btn{
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:14px 28px;
+
+    border-radius:12px;
+
+    font-size:16px;
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.primary-btn{
+
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+    color:white;
+    margin-right:15px;
+    box-shadow:0 8px 20px rgba(79,70,229,.3);
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-2px);
+    box-shadow:0 12px 25px rgba(79,70,229,.4);
+
+}
+
+.secondary-btn{
+
+    background:white;
+
+    border:1px solid #e0e7ff;
+
+    color:#4f46e5;
+
+}
+
+.secondary-btn:hover{
+
+    border-color:#7c3aed;
+    background:#f5f3ff;
+    transform:translateY(-2px);
+
+}
+
+/* ================= RIGHT CARD ================= */
+
+.hero-right{
+
+    flex:1;
+
+    display:flex;
+    justify-content:center;
+
+}
+
+.ai-card{
+
+    width:100%;
+    max-width:360px;
+
+    background:linear-gradient(135deg,#eef2ff 0%,#e0f2fe 100%);
+
+    border-radius:24px;
+
+    padding:35px;
+
+    box-shadow:0 20px 45px rgba(79,70,229,.15);
+
+    border:1px solid #e0e7ff;
+
+    text-align:center;
+
+}
+
+.brain{
+
+    font-size:72px;
+
+    margin-bottom:20px;
+
+}
+
+.ai-card h2{
+
+    margin-bottom:10px;
+    background:linear-gradient(90deg,#4f46e5,#2563eb);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+
+}
+
+.ai-card p{
+
+    color:#64748b;
+
+    margin-bottom:25px;
+
+}
+
+.stats{
+
+    display:flex;
+
+    justify-content:space-between;
+
+}
+
+.stats h3{
+
+    background:linear-gradient(90deg,#4f46e5,#7c3aed);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+
+    font-size:30px;
+
+}
+
+.stats p{
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+/* ================= COMMON SECTION ================= */
+
+.features,
+.workflow,
+.technology{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    padding:80px 40px;
+
+}
+
+.features h2,
+.workflow h2,
+.technology h2{
+
+    text-align:center;
+
+    font-size:40px;
+
+    margin-bottom:50px;
+
+    color:#1e1b4b;
+
+    font-weight:700;
+
+}
+
+/* ================= FEATURES ================= */
+
+.feature-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.feature-box{
+
+    background:linear-gradient(160deg,#ffffff 0%,#f5f7ff 100%);
+
+    border:1px solid #e0e7ff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    transition:.3s;
+
+}
+
+.feature-box:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(79,70,229,.15);
+
+    border-color:#c7d2fe;
+
+}
+
+.feature-box h3{
+
+    margin:18px 0;
+    display:flex;
+    align-items:center;
+    color:#312e81;
+
+}
+
+.feature-box p{
+
+    color:#64748b;
+
+    line-height:1.7;
+
+}
+
+/* ================= WORKFLOW ================= */
+
+.steps{
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:nowrap;
+    gap:0;
+
+}
+
+.step-box{
+
+    background:linear-gradient(160deg,#ffffff 0%,#f5f7ff 100%);
+    border:1px solid #e0e7ff;
+    border-radius:18px;
+    padding:24px 20px;
+    text-align:center;
+    transition:.3s;
+    flex:1;
+    max-width:220px;
+    font-weight:600;
+    color:#312e81;
+
+}
+
+.step-box:hover{
+
+    transform:translateY(-6px);
+    box-shadow:0 15px 35px rgba(79,70,229,.15);
+    border-color:#a5b4fc;
+
+}
+
+.step-icon{
+
+    display:flex;
+    justify-content:center;
+    margin-bottom:10px;
+
+}
+
+.step-arrow{
+
+    font-size:22px;
+    background:linear-gradient(90deg,#4f46e5,#7c3aed);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+    padding:0 12px;
+    flex-shrink:0;
+
+}
+
+/* ================= TECHNOLOGY ================= */
+
+.technology{
+
+    text-align:center;
+
+}
+
+.technology span{
+
+    display:inline-block;
+
+    padding:12px 22px;
+
+    margin:8px;
+
+    border-radius:30px;
+
+    background:linear-gradient(135deg,#eef2ff,#e0f2fe);
+
+    border:1px solid #c7d2fe;
+
+    color:#4f46e5;
+
+    font-weight:600;
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    padding:35px;
+
+    text-align:center;
+
+    color:#64748b;
+
+    border-top:1px solid #e0e7ff;
+
+    margin-top:40px;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+.hero{
+
+    flex-direction:column;
+    text-align:center;
+
+}
+
+.hero-left h1{
+
+    font-size:42px;
+
+}
+
+.hero-left p{
+
+    max-width:100%;
+
+}
+
+.feature-container{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.steps{
+    flex-direction:column;
+}
+
+.step-box{
+    max-width:100%;
+    width:100%;
+}
+
+.step-arrow{
+    transform:rotate(90deg);
+    padding:6px 0;
+}
+
+}
+
+@media(max-width:600px){
+
+.hero{
+
+    padding:50px 20px;
+
+}
+
+.features,
+.workflow,
+.technology{
+
+    padding:60px 20px;
+
+}
+
+.hero-left h1{
+
+    font-size:34px;
+
+}
+
+.primary-btn,
+.secondary-btn{
+
+    width:100%;
+    margin:10px 0;
+
+}
+
+}

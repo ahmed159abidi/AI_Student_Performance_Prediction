@@ -1,0 +1,817 @@
+/* =========================================
+        PROFESSIONAL LIGHT DASHBOARD
+        (Matched with Home Page Theme)
+========================================= */
+
+.dashboard{
+
+    min-height:100vh;
+
+    padding:40px 60px;
+
+    background:linear-gradient(180deg,#f5f7ff 0%,#eef2ff 40%,#f8fafc 100%);
+
+    color:#1e293b;
+
+}
+/* =========================================
+                HERO
+========================================= */
+
+.dashboard .hero{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+    margin-bottom:45px;
+
+}
+
+.hero-left{
+
+    flex:1;
+
+    min-width:280px;
+
+}
+
+.hero-icon{
+
+    display:flex;
+
+    margin-bottom:12px;
+
+}
+
+.dashboard .hero h1{
+
+    font-size:36px;
+
+    font-weight:700;
+
+    color:#1e1b4b;
+
+    letter-spacing:-1px;
+
+    margin:0 0 10px 0;
+
+}
+
+@keyframes gradientShift{
+    0%{background-position:0% center;}
+    50%{background-position:100% center;}
+    100%{background-position:0% center;}
+}
+
+.tagline{
+
+    font-size:16px;
+
+    font-weight:600;
+
+    background:linear-gradient(90deg,#4f46e5,#7c3aed);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+
+    margin-bottom:16px;
+
+}
+
+.tech-badges{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+}
+
+.tech-badge{
+
+    display:inline-flex !important;
+
+    align-items:center !important;
+
+    gap:6px !important;
+
+    padding:8px 18px !important;
+
+    border-radius:30px !important;
+
+    font-size:13px !important;
+
+    font-weight:700 !important;
+
+    letter-spacing:.3px !important;
+
+    line-height:normal !important;
+
+    white-space:nowrap !important;
+
+    width:auto !important;
+
+    height:auto !important;
+
+    background-clip:border-box !important;
+
+    -webkit-background-clip:border-box !important;
+
+    color:#ffffff !important;
+
+    -webkit-text-fill-color:#ffffff !important;
+
+    opacity:1 !important;
+
+    text-indent:0 !important;
+
+    overflow:visible !important;
+
+}
+
+.tech-react{
+
+    background:linear-gradient(135deg,#20232a,#61dafb) !important;
+
+}
+
+.tech-fastapi{
+
+    background:linear-gradient(135deg,#005571,#009688) !important;
+
+}
+
+.tech-python{
+
+    background:linear-gradient(135deg,#ffd43b,#3776ab) !important;
+
+    color:#1e1b4b !important;
+
+    -webkit-text-fill-color:#1e1b4b !important;
+
+}
+
+.tech-mysql{
+
+    background:linear-gradient(135deg,#00000f,#4479a1) !important;
+
+}
+
+.hero-right{
+
+    flex-shrink:0;
+
+    max-width:320px;
+
+    text-align:right;
+
+}
+
+.subtitle{
+
+    font-size:17px;
+
+    color:#64748b;
+
+}
+
+@media(max-width:768px){
+
+.dashboard .hero{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.hero-left{
+
+    text-align:center;
+
+}
+
+.hero-icon{
+
+    justify-content:center;
+
+}
+
+.tech-badges{
+
+    justify-content:center;
+
+}
+
+.hero-right{
+
+    max-width:100%;
+
+    text-align:center;
+
+}
+
+.dashboard .hero h1{
+
+    font-size:28px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.tech-badges{
+
+    gap:8px;
+
+}
+
+.tech-badge{
+
+    padding:6px 14px !important;
+
+    font-size:11px !important;
+
+}
+
+}
+/* =========================================
+            DASHBOARD CARDS
+========================================= */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:22px;
+
+}
+
+/* Main Card */
+
+.card{
+
+    background:linear-gradient(160deg,#ffffff 0%,#f5f7ff 100%);
+
+    border:1px solid #e0e7ff;
+
+    border-radius:20px;
+
+    padding:24px;
+
+    box-shadow:0 8px 25px rgba(79,70,229,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(79,70,229,.15);
+
+    border-color:#c7d2fe;
+
+}
+
+/* Card Title */
+
+.card h3{
+
+    font-size:16px;
+
+    color:#64748b;
+
+    margin-bottom:12px;
+
+    font-weight:600;
+
+}
+
+/* Card Value */
+
+.card h2{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    background:linear-gradient(90deg,#4f46e5,#7c3aed);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+
+}
+
+/* Icon */
+
+.icon{
+
+    font-size:34px;
+
+    margin-bottom:15px;
+
+    background:linear-gradient(135deg,#4f46e5,#2563eb);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+
+}
+
+/* Remove old colors */
+
+.blue,
+.green,
+.purple,
+.orange,
+.dark,
+.sky{
+
+    background:linear-gradient(160deg,#ffffff 0%,#f5f7ff 100%);
+
+}
+
+/* =========================================
+        SECOND ROW
+========================================= */
+
+.second-row{
+
+    margin-top:24px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:22px;
+
+}
+/* =========================================
+            CHART SECTION
+========================================= */
+
+.chart-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+    margin-top:35px;
+
+}
+
+.chart-card{
+
+    background:linear-gradient(160deg,#ffffff 0%,#f5f7ff 100%);
+
+    border:1px solid #e0e7ff;
+
+    border-radius:20px;
+
+    padding:24px;
+
+    box-shadow:0 8px 25px rgba(79,70,229,.08);
+
+    transition:.3s;
+
+    height:380px;
+
+}
+
+.chart-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 15px 35px rgba(79,70,229,.15);
+
+    border-color:#c7d2fe;
+
+}
+
+.chart-card h3{
+
+    color:#312e81;
+
+    font-size:20px;
+
+    margin-bottom:20px;
+
+    font-weight:600;
+
+}
+
+.chart-card canvas{
+
+    max-height:270px !important;
+
+}
+
+.small-chart{
+
+    height:380px;
+
+}
+
+/* =========================================
+            RECENT STUDENTS
+========================================= */
+
+.recent{
+
+    margin-top:35px;
+
+    background:linear-gradient(160deg,#ffffff 0%,#f5f7ff 100%);
+
+    border:1px solid #e0e7ff;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 8px 25px rgba(79,70,229,.08);
+
+    transition:.3s;
+
+}
+
+.recent:hover{
+
+    box-shadow:0 15px 35px rgba(79,70,229,.12);
+
+}
+
+.recent-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+.recent-header h2{
+
+    color:#1e1b4b;
+
+    font-size:24px;
+
+    font-weight:700;
+
+}
+
+.student-box{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:16px 20px;
+
+    margin-top:12px;
+
+    border-radius:14px;
+
+    background:#f8fafc;
+
+    border:1px solid #e0e7ff;
+
+    transition:.3s;
+
+}
+
+.student-box:hover{
+
+    background:#f5f3ff;
+
+    border-color:#c7d2fe;
+
+    transform:translateX(5px);
+
+}
+
+.avatar{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+
+    color:white;
+
+    font-weight:bold;
+
+    font-size:18px;
+
+    box-shadow:0 6px 15px rgba(79,70,229,.3);
+
+}
+
+.student-box h4{
+
+    color:#1e293b;
+
+    margin-bottom:4px;
+
+}
+
+.student-box p{
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+.student-score{
+
+    font-size:18px;
+
+    font-weight:700;
+
+    background:linear-gradient(90deg,#4f46e5,#7c3aed);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+
+}
+/* =========================================
+            INSIGHTS SECTION
+========================================= */
+
+.insight-section{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:25px;
+
+    margin-top:35px;
+
+}
+
+.insight-card,
+.top-card{
+
+    background:linear-gradient(160deg,#ffffff 0%,#f5f7ff 100%);
+
+    border:1px solid #e0e7ff;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 8px 25px rgba(79,70,229,.08);
+
+    transition:.3s;
+
+}
+
+.insight-card:hover,
+.top-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 35px rgba(79,70,229,.15);
+
+    border-color:#c7d2fe;
+
+}
+
+.insight-card h2,
+.top-card h2{
+
+    font-size:24px;
+
+    color:#1e1b4b;
+
+    margin-bottom:18px;
+
+    font-weight:700;
+
+}
+
+.insight-card ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.insight-card li{
+
+    padding:12px 0;
+
+    border-bottom:1px solid #e0e7ff;
+
+    color:#475569;
+
+    font-size:15px;
+
+}
+
+.insight-card li:last-child{
+
+    border-bottom:none;
+
+}
+
+.top-card{
+
+    text-align:center;
+
+}
+
+.top-card h1{
+
+    font-size:58px;
+
+    margin:15px 0;
+
+    font-weight:700;
+
+    background:linear-gradient(90deg,#4f46e5,#7c3aed,#2563eb);
+    background-size:200% auto;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+    animation:gradientShift 6s ease infinite;
+
+}
+
+.top-card p{
+
+    color:#64748b;
+
+    font-size:16px;
+
+}
+
+/* =========================================
+                FOOTER
+========================================= */
+
+.footer-dashboard{
+
+    margin-top:40px;
+
+    padding:25px;
+
+    text-align:center;
+
+    color:#64748b;
+
+    font-size:15px;
+
+    border-top:1px solid #e0e7ff;
+
+}
+
+/* =========================================
+              RESPONSIVE
+========================================= */
+
+@media(max-width:1100px){
+
+.cards{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.chart-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.second-row{
+
+    grid-template-columns:1fr;
+
+}
+
+.insight-section{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.dashboard{
+
+    padding:20px;
+
+}
+
+.dashboard .hero h1{
+
+    font-size:34px;
+
+}
+
+.subtitle{
+
+    font-size:15px;
+
+}
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+.chart-card{
+
+    height:auto;
+
+}
+
+.student-box{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:12px;
+
+}
+
+.avatar{
+
+    margin-bottom:8px;
+
+}
+
+.top-card h1{
+
+    font-size:46px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.dashboard{
+
+    padding:15px;
+
+}
+
+.dashboard .hero{
+
+    margin-bottom:25px;
+
+}
+
+.dashboard .hero h1{
+
+    font-size:28px;
+
+}
+
+.chart-card,
+.card,
+.recent,
+.insight-card,
+.top-card{
+
+    padding:18px;
+
+}
+
+}
